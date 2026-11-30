@@ -76,16 +76,12 @@ const translations = {
     edu3Title: "کاردانی متالورژی",
     edu3Date: "۱۳۹۵ – ۱۳۹۸",
     edu3Uni: "دانشگاه ارومیه",
-    contactTitle: "ارسال پیام",
-    lblName: "نام شما",
-    phName: "مثلاً: علی رضایی",
-    lblEmail: "ایمیل",
-    lblMsg: "پیام",
-    phMsg: "پیام خود را بنویسید...",
-    btnSend: "ارسال پیام",
+    contactTitle: "راه‌های ارتباطی",
+    ctPhone: "تماس تلفنی",
+    ctTelegram: "تلگرام",
+    ctGithub: "گیت‌هاب",
+    ctEmail: "ایمیل",
     footerCopy: "© ۲۰۲۶ — محمدحسین امینی",
-    errMsg: "لطفاً نام، ایمیل معتبر و پیام خود را وارد کنید.",
-    okMsg: "پیام شما ثبت شد. سپاس از ارتباط شما!"
   },
   en: {
     brandName: "Mohammad Hossein Amini",
@@ -164,16 +160,12 @@ const translations = {
     edu3Title: "Associate Degree in Metallurgy",
     edu3Date: "2016 – 2019",
     edu3Uni: "Urmia University",
-    contactTitle: "Send a Message",
-    lblName: "Your Name",
-    phName: "e.g. John Doe",
-    lblEmail: "Email",
-    lblMsg: "Message",
-    phMsg: "Write your message...",
-    btnSend: "Send Message",
+    contactTitle: "Contact",
+    ctPhone: "Phone",
+    ctTelegram: "Telegram",
+    ctGithub: "GitHub",
+    ctEmail: "Email",
     footerCopy: "© 2026 — Mohammad Hossein Amini",
-    errMsg: "Please enter your name, a valid email, and a message.",
-    okMsg: "Message received. Thank you for reaching out!"
   }
 };
 
@@ -184,8 +176,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const printBtn = document.getElementById("printBtn");
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
-  const contactForm = document.getElementById("contactForm");
-  const formStatus = document.getElementById("formStatus");
 
   let currentLang = localStorage.getItem("cv-lang") || "fa";
 
@@ -244,27 +234,5 @@ document.addEventListener("DOMContentLoaded", () => {
       navLinks.classList.remove("open");
       menuToggle.setAttribute("aria-expanded", "false");
     });
-  });
-
-  contactForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const message = document.getElementById("message").value.trim();
-    const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-
-    if (!name || !emailValid || !message) {
-      formStatus.textContent = translations[currentLang].errMsg;
-      formStatus.className = "form-status error";
-      return;
-    }
-
-    const subject = encodeURIComponent(`پیام از سایت رزومه - ${name}`);
-    const body = encodeURIComponent(`نام: ${name}\nایمیل: ${email}\n\n${message}`);
-    window.location.href = `mailto:m.aminikhalkhaali@gmail.com?subject=${subject}&body=${body}`;
-
-    formStatus.textContent = translations[currentLang].okMsg;
-    formStatus.className = "form-status success";
-    contactForm.reset();
   });
 });

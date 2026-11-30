@@ -324,27 +324,25 @@
 
         <!-- تماس -->
         <section id="contact" class="section">
-          <h2 class="sec-title" data-i18n="contactTitle">ارسال پیام</h2>
-          <form class="card contact-form" id="contactForm" novalidate>
-            <div class="form-row">
-              <div class="field">
-                <label for="name" data-i18n="lblName">نام شما</label>
-                <input type="text" id="name" name="name" placeholder="مثلاً: علی رضایی" data-i18n-placeholder="phName" required />
-              </div>
-              <div class="field">
-                <label for="email" data-i18n="lblEmail">ایمیل</label>
-                <input type="email" id="email" name="email" placeholder="example@email.com" dir="ltr" required />
-              </div>
-            </div>
-            <div class="field">
-              <label for="message" data-i18n="lblMsg">پیام</label>
-              <textarea id="message" name="message" rows="3" placeholder="پیام خود را بنویسید..." data-i18n-placeholder="phMsg" required></textarea>
-            </div>
-            <div class="form-footer">
-              <button type="submit" class="btn btn-gold" data-i18n="btnSend">ارسال پیام</button>
-              <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
-            </div>
-          </form>
+          <h2 class="sec-title" data-i18n="contactTitle">راه‌های ارتباطی</h2>
+          <div class="cards-2col">
+            <a href="tel:09147536367" class="card contact-card">
+              <h3 data-i18n="ctPhone">تماس تلفنی</h3>
+              <p dir="ltr">09147536367</p>
+            </a>
+            <a href="https://t.me/MamadDotNet" target="_blank" rel="noopener noreferrer" class="card contact-card">
+              <h3 data-i18n="ctTelegram">تلگرام</h3>
+              <p dir="ltr">@MamadDotNet</p>
+            </a>
+            <a href="https://github.com/mohammadAmn-1998" target="_blank" rel="noopener noreferrer" class="card contact-card">
+              <h3 data-i18n="ctGithub">گیت‌هاب</h3>
+              <p dir="ltr">github.com/mohammadAmn-1998</p>
+            </a>
+            <a href="mailto:m.aminikhalkhaali@gmail.com" class="card contact-card">
+              <h3 data-i18n="ctEmail">ایمیل</h3>
+              <p dir="ltr">m.aminikhalkhaali@gmail.com</p>
+            </a>
+          </div>
         </section>
       </main>
     </div>
