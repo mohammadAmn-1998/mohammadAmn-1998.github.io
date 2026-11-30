@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Hossein Amini | .NET Backend Engineer</title>
+  <meta name="description" content="Personal resume of Mohammad Hossein Amini — .NET Backend Developer & Software Engineer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- نوار ناوبری -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Brand Home">
+        <!-- لوگوی اختصاصی برند MA -->
+        <svg class="brand-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="url(#brandGrad)" />
+          <path d="M10 28V12L17 21L24 12V28" stroke="#0B1120" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M26 28L30 14L34 28" stroke="#0B1120" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="30" cy="11" r="1.8" fill="#0B1120" />
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#F59E0B" />
+              <stop offset="1" stop-color="#FBBF24" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-text" data-i18n="brandName">محمدحسین امینی</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#hero" data-i18n="navHome">صفحه اصلی</a>
+        <a href="#about" data-i18n="navAbout">درباره من</a>
+        <a href="#skills" data-i18n="navSkills">مهارت‌ها</a>
+        <a href="#experience" data-i18n="navExp">سوابق</a>
+        <a href="#education" data-i18n="navEdu">تحصیلات</a>
+        <a href="#contact" data-i18n="navContact">تماس</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch Language">EN</button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- اسکلت بارگذاری -->
+    <div class="skeleton-wrapper" id="skeletonLoader" aria-hidden="true">
+      <div class="sk-layout">
+        <div class="sk-card">
+          <div class="sk-circle"></div>
+          <div class="sk-line sk-title"></div>
+          <div class="sk-line sk-text short"></div>
+          <div class="sk-line sk-text"></div>
+        </div>
+        <div class="sk-main">
+          <div class="sk-card">
+            <div class="sk-line sk-title"></div>
+            <div class="sk-line sk-text"></div>
+          </div>
+          <div class="sk-grid">
+            <div class="sk-card"><div class="sk-line sk-heading"></div><div class="sk-line sk-text"></div></div>
+            <div class="sk-card"><div class="sk-line sk-heading"></div><div class="sk-line sk-text"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- چیدمان اصلی -->
+    <div class="app-layout main-content" id="mainContent">
+      <!-- سایدبار -->
+      <aside class="sidebar">
+        <div class="profile-box">
+          <div class="avatar-ring">
+            <img src="https://github.com/mohammadAmn-1998.png" alt="Mohammad Hossein Amini" class="avatar-img" />
+          </div>
+          <h2 class="profile-name" data-i18n="brandName">محمدحسین امینی</h2>
+          <p class="profile-role" data-i18n="roleTitle">.NET Backend Engineer &amp; Software Architect</p>
+          <a href="https://github.com/mohammadAmn-1998" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-block">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+            <span data-i18n="githubBtn">پروفایل گیت‌هاب</span>
+          </a>
+          <button type="button" id="printBtn" class="btn btn-outline-gold btn-block" style="margin-top: 8px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span data-i18n="printBtn">دانلود / چاپ رزومه (PDF)</span>
+          </button>
+        </div>
+
+        <div class="side-divider"></div>
+
+        <ul class="info-list">
+          <li><span data-i18n="lblLocation">موقعیت:</span><strong data-i18n="valLocation">اردبیل، ایران</strong></li>
+          <li><span data-i18n="lblAge">سن:</span><strong data-i18n="valAge">۲۹ سال</strong></li>
+          <li><span data-i18n="lblExp">سابقه:</span><strong data-i18n="valExp">۳+ سال</strong></li>
+          <li><span data-i18n="lblEnglish">انگلیسی:</span><strong>B2</strong></li>
+          <li><span data-i18n="lblMilitary">نظام وظیفه:</span><strong data-i18n="valMilitary"> پایان خدمت</strong></li>
+          <li><span data-i18n="lblPhone">تلفن:</span><a href="tel:09147536367" dir="ltr"><strong>09147536367</strong></a></li>
+          <li><span data-i18n="lblEmailSide">ایمیل:</span><a href="mailto:m.aminikhalkhaali@gmail.com" dir="ltr"><strong>m.aminikhalkhaali@gmail.com</strong></a></li>
+        </ul>
+
+        <div class="side-divider"></div>
+
+        <!-- امتیازدهی ستاره‌ای مهارت‌ها -->
+        <h3 class="side-heading" data-i18n="coreStack">تسلط فنی</h3>
+        <div class="star-skills">
+          <div class="star-row"><span><bdi dir="ltr">C#</bdi></span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>SQL Server</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>Entity Framework</span><span class="stars" aria-label="5 stars">★★★★★</span></div>
+          <div class="star-row"><span>Clean Architecture</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>Git &amp; GitHub</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span><bdi dir="ltr">.NET / ASP.NET</bdi></span><span class="stars" aria-label="5 stars">★★★★★</span></div>
+          <div class="star-row"><span>REST API &amp; SignalR</span><span class="stars" aria-label="4.5 stars">★★★★<span class="half">★</span></span></div>
+          <div class="star-row"><span>MySQL</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span data-i18n="skillNetwork">شبکه (Networking)</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>Bootstrap</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>JavaScript</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>jQuery</span><span class="stars" aria-label="4 stars">★★★★☆</span></div>
+          <div class="star-row"><span>React &amp; Next.js</span><span class="stars" aria-label="3 stars">★★★☆☆</span></div>
+          <div class="star-row"><span>Docker</span><span class="stars" aria-label="2.5 stars">★★☆☆☆</span></div>
+        </div>
+
+        <div class="side-divider"></div>
+
+        <h3 class="side-heading" data-i18n="sideTools">ابزارها و تکنولوژی‌ها</h3>
+        <div class="side-tags">
+          <span class="side-tag">CQRS &amp; MediatR</span>
+          <span class="side-tag">Repository &amp; UoW</span>
+          <span class="side-tag">DI</span>
+          <span class="side-tag">JWT &amp; Identity</span>
+          <span class="side-tag">RBAC &amp; OAuth</span>
+          <span class="side-tag">Serilog &amp; NLog</span>
+          <span class="side-tag">Swagger &amp; Postman</span>
+          <span class="side-tag">xUnit / NUnit</span>
+          <span class="side-tag">Redis &amp; MemoryCache</span>
+          <span class="side-tag">Stored Procedure</span>
+          <span class="side-tag">Hangfire</span>
+          <span class="side-tag">BackgroundService</span>
+          <span class="side-tag">TypeScript</span>
+          <span class="side-tag">HTML5 &amp; CSS3</span>
+          <span class="side-tag">Tailwind CSS</span>
+          <span class="side-tag">Bootstrap</span>
+          <span class="side-tag">IIS &amp; Nginx</span>
+          <span class="side-tag">AI Agents</span>
+          <span class="side-tag">Software Architecture</span>
+        </div>
+      </aside>
+
+      <!-- محتوای اصلی -->
+      <main class="main-area">
+        <section id="hero" class="hero-banner">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1 data-i18n="heroTitle">طراحی سیستم‌های بک‌اند مقیاس‌پذیر با معماری تمیز</h1>
+            <p class="hero-code" data-i18n="heroSub">
+              مهندس نرم‌افزار و توسعه‌دهنده ارشد .NET با تمرکز بر کارایی، امنیت داده و جریان‌های کاری مبتنی بر ایجنت‌های هوش مصنوعی.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-gold" data-i18n="ctaContact">ارتباط با من</a>
+              <a href="#experience" class="btn btn-ghost" data-i18n="ctaExp">مشاهده سوابق</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- درباره من -->
+        <section id="about" class="section">
+          <h2 class="sec-title" data-i18n="aboutTitle">درباره من و علایق</h2>
+          <div class="card bio-card">
+            <p class="bio-text" data-i18n="bioText">
+              توسعه‌دهنده بک‌اند ۲۹ ساله با ۳ سال سابقه حرفه‌ای در کدنویسی و طراحی سیستم‌های یکپارچه سازمانی، طراحی وب‌سایت و توسعه APIهای REST. خارج از محیط کدنویسی، به دویدن، ورزش، تماشای فیلم و سینما و خواندن رمان، به‌ویژه رمان‌های روسی علاقه دارم.
+            </p>
+            <div class="interest-pills">
+              <span class="interest-pill" data-i18n="intTeam">🤝 کار تیمی و انگیزه یادگیری</span>
+              <span class="interest-pill" data-i18n="intRun">🏃 دویدن و ورزش</span>
+              <span class="interest-pill" data-i18n="intCinema">🎬 فیلم و سینما</span>
+              <span class="interest-pill" data-i18n="intBook">📚 رمان‌های روسی</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- مهارت‌ها و توانمندی‌ها -->
+        <section id="skills" class="section">
+          <h2 class="sec-title" data-i18n="skillsTitle">مهارت‌های فنی (Technical Skills)</h2>
+          <div class="cards-2col">
+            <article class="card skill-card">
+              <h3 data-i18n="sk1Title">زبان و فریمورک</h3>
+              <div class="skill-chips">
+                <strong class="skill-chip accent"><bdi dir="ltr">C#</bdi></strong>
+                <strong class="skill-chip accent">ASP.NET Core</strong>
+                <strong class="skill-chip accent">Entity Framework Core</strong>
+                <strong class="skill-chip">LINQ</strong>
+                <strong class="skill-chip">Web API</strong>
+              </div>
+            </article>
+            <article class="card skill-card">
+              <h3 data-i18n="sk2Title">پایگاه داده</h3>
+              <div class="skill-chips">
+                <strong class="skill-chip accent">SQL Server</strong>
+                <strong class="skill-chip">Stored Procedure</strong>
+                <strong class="skill-chip">Query Optimization</strong>
+                <strong class="skill-chip">Schema Design</strong>
+                <strong class="skill-chip accent">MySQL</strong>
+              </div>
+            </article>
+            <article class="card skill-card">
+              <h3 data-i18n="sk3Title">معماری و ارتباطات</h3>
+              <div class="skill-chips">
+                <strong class="skill-chip accent">Clean Architecture</strong>
+                <strong class="skill-chip accent">RESTful API</strong>
+                <strong class="skill-chip accent">SignalR</strong>
+                <strong class="skill-chip">CQRS &amp; MediatR</strong>
+              </div>
+            </article>
+            <article class="card skill-card">
+              <h3 data-i18n="sk4Title">ابزارها، فرانت‌اند و هوش مصنوعی</h3>
+              <div class="skill-chips">
+                <strong class="skill-chip accent">Git &amp; GitHub</strong>
+                <strong class="skill-chip">HTML5 &amp; CSS3</strong>
+                <strong class="skill-chip accent">JavaScript &amp; jQuery</strong>
+                <strong class="skill-chip">Bootstrap &amp; Tailwind</strong>
+                <strong class="skill-chip">React &amp; Next.js</strong>
+                <strong class="skill-chip">Docker</strong>
+                <strong class="skill-chip accent">AI Agents</strong>
+              </div>
+            </article>
+            <article class="card skill-card skill-card-wide">
+              <h3 data-i18n="sk5Title">طراحی سیستم و حل مسئله</h3>
+              <div class="skill-chips">
+                <strong class="skill-chip accent">Analytical Thinking</strong>
+                <strong class="skill-chip accent">Root Cause Analysis</strong>
+                <strong class="skill-chip">Modular Design</strong>
+                <strong class="skill-chip">Scalability</strong>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- سوابق شغلی و کاری -->
+        <section id="experience" class="section">
+          <h2 class="sec-title" data-i18n="expTitle">سوابق شغلی و کاری</h2>
+          <div class="timeline-list">
+            <article class="card">
+              <div class="card-top">
+                <h3 data-i18n="exp1Title">توسعه‌دهنده بک‌اند .NET (اتوماسیون اداری)</h3>
+                <span class="badge-gold" data-i18n="exp1Date">۲ سال اخیر</span>
+              </div>
+              <p class="card-sub" data-i18n="exp1Comp">شرکت ایمن‌پرداز اردبیل</p>
+              <p data-i18n="exp1Desc">طراحی و توسعه ماژول‌های اتوماسیون با Clean Architecture، طراحی و توسعه پایگاه‌داده‌های رابطه‌ای همراه با تیم، و بهینه‌سازی کوئری‌های EF Core و SQL Server برای کاهش چشمگیر زمان پاسخگویی APIها.</p>
+            </article>
+            <article class="card">
+              <div class="card-top">
+                <h3 data-i18n="exp2Title">توسعه‌دهنده نرم‌افزار و وب (فول‌استک)</h3>
+                <span class="badge-gold" data-i18n="exp2Date">۳ سال سابقه</span>
+              </div>
+              <p class="card-sub" data-i18n="exp2Comp">پروژه‌های تیمی و سازمانی</p>
+              <p data-i18n="exp2Desc">پیاده‌سازی سرویس‌های RESTful، ارتباطات بلادرنگ با SignalR و تحویل منظم پروژه‌ها در همکاری نزدیک با تیم فنی.</p>
+            </article>
+            <article class="card">
+              <div class="card-top">
+                <h3 data-i18n="pr0Title">وب‌سایت معماران هوما</h3>
+                <a href="https://hoomaarchitects.ir/" target="_blank" rel="noopener noreferrer" class="badge-gold" data-i18n="viewSite">مشاهده سایت ↗</a>
+              </div>
+              <p data-i18n="pr0Desc">طراحی و پیاده‌سازی وب‌سایت رسمی گروه معماران هوما با تمرکز بر رابط کاربری مدرن، سرعت بارگذاری و نمایش نمونه کارها.</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="pr1Title">سیستم اتوماسیون اداری سازمانی</h3>
+              <p data-i18n="pr1Desc">معماری لایه‌ای با C#، ASP.NET Core، Entity Framework و SQL Server؛ مدیریت گردش کار، نامه‌نگاری و گزارش‌گیری سریع.</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="pr2Title">پلتفرم چت بلادرنگ و وبلاگ</h3>
+              <p data-i18n="pr2Desc">پیاده‌سازی پیام‌رسانی آنی با SignalR و REST API همراه با رابط کاربری واکنش‌گرا و ساختار ماژولار.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- تحصیلات -->
+        <section id="education" class="section">
+          <h2 class="sec-title" data-i18n="eduTitle">تحصیلات</h2>
+          <div class="timeline-list">
+            <article class="card">
+              <div class="card-top">
+                <h3 data-i18n="edu1Title">کارشناسی ارشد مهندسی نرم‌افزار</h3>
+                <span class="badge-gold" data-i18n="edu1Date">در حال تحصیل</span>
+              </div>
+              <p class="card-sub" data-i18n="edu1Uni">دانشگاه آزاد اسلامی واحد اردبیل</p>
+            </article>
+            <article class="card">
+              <div class="card-top">
+                <h3 data-i18n="edu2Title">کارشناسی مهندسی نرم‌افزار</h3>
+                <span class="badge-gold" data-i18n="edu2Date">۱۴۰۰ – ۱۴۰۳</span>
+              </div>
+              <p class="card-sub" data-i18n="edu2Uni">دانشگاه آزاد اسلامی واحد خلخال</p>
+            </article>
+            <article class="card">
+              <div class="card-top">
+                <h3 data-i18n="edu3Title">کاردانی متالورژی</h3>
+                <span class="badge-gold" data-i18n="edu3Date">۱۳۹۵ – ۱۳۹۸</span>
+              </div>
+              <p class="card-sub" data-i18n="edu3Uni">دانشگاه ارومیه</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- تماس -->
+        <section id="contact" class="section">
+          <h2 class="sec-title" data-i18n="contactTitle">ارسال پیام</h2>
+          <form class="card contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name" data-i18n="lblName">نام شما</label>
+                <input type="text" id="name" name="name" placeholder="مثلاً: علی رضایی" data-i18n-placeholder="phName" required />
+              </div>
+              <div class="field">
+                <label for="email" data-i18n="lblEmail">ایمیل</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" dir="ltr" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="message" data-i18n="lblMsg">پیام</label>
+              <textarea id="message" name="message" rows="3" placeholder="پیام خود را بنویسید..." data-i18n-placeholder="phMsg" required></textarea>
+            </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-gold" data-i18n="btnSend">ارسال پیام</button>
+              <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">© ۲۰۲۶ — محمدحسین امینی</span>
+      <a href="https://github.com/mohammadAmn-1998" target="_blank" rel="noopener noreferrer">github.com/mohammadAmn-1998</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
